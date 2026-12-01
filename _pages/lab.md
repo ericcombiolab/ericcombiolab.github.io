@@ -10,6 +10,12 @@ nav_order: 8
 ## 2026
 <hr>
 
+### INSPIRE Advisory Committee and BRIGHT — 22 November 2026
+
+Prof. Lu Zhang received his appointment as a member of the INSPIRE International Advisory Committee and spoke at the International Workshop on Pediatric Guideline Methodology (BRIGHT 2026) at the Children's Hospital of Chongqing Medical University. [Read more]({{ '/news/bright-inspire-2026/' | relative_url }}).
+
+{% include bright-inspire-2026-gallery.liquid %}
+
 ### BioMap Summit — 6 November 2026
 
 Prof. Lu Zhang served as a panelist at BioMap's International Bio-Computing Innovation Summit 2026. He also joined BioMap CEO Wei Liu for interviews with the South China Morning Post and Ming Pao on AI for Genomics and AI for Traditional Chinese Medicine (TCM). [Read more]({{ '/news/biomap-summit-2026/' | relative_url }}).

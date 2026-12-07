@@ -33,3 +33,11 @@ AI for Genomics, Microbiology and Metabolomics
 Large Language Models for Healthcare and Scientific Research
 
 AI for Traditional Chinese Medicine
+
+## Recommendation Letters for Undergraduate and MSc Students
+
+I am always happy to support students in their academic and professional development. To write a responsible and personalised recommendation letter, I need to know your work and abilities well enough to provide a meaningful assessment. If you would like to request a recommendation letter from me, please meet at least one of the following criteria:
+
+1. If you have not conducted research with me, you should have taken one of my courses and achieved a grade of **A- or above**. You should also have interacted actively with me during the course so that I have a good understanding of your academic work and how you think.
+2. If you have completed an MSc research project or a final-year project (FYP) under my supervision, you should have demonstrated strong performance and achieved a grade of **B+ or above** in the project.
+3. You have conducted a research project under my supervision that has resulted in a published paper.

@@ -10,6 +10,12 @@ nav_order: 8
 ## 2026
 <hr>
 
+### Visit by Prof. Ben Raphael — 4 December 2026
+
+Prof. Ben Raphael from Princeton University visited HKBU at the invitation of Prof. Lu Zhang, delivered a distinguished lecture on spatiotemporal dynamics of biological tissues, and discussed ongoing research projects with our lab. [Read more]({{ '/news/ben-raphael-visit-2026/' | relative_url }}).
+
+{% include ben-raphael-visit-2026-gallery.liquid %}
+
 ### INSPIRE Advisory Committee and BRIGHT — 22 November 2026
 
 Prof. Lu Zhang received his appointment as a member of the INSPIRE International Advisory Committee and spoke at the International Workshop on Pediatric Guideline Methodology (BRIGHT 2026) at the Children's Hospital of Chongqing Medical University. [Read more]({{ '/news/bright-inspire-2026/' | relative_url }}).
